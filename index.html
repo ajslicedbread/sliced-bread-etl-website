@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sliced Bread ETL · Data migration tool for Salesforce</title>
+<meta name="description" content="Move complex data into Salesforce without writing code. See what happened to every record, from the first test to the final load.">
+<link rel="icon" href="assets/img/logo-icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body>
+<div class="v-page">
+
+<section style="position: relative; padding-bottom: clamp(64px, 7vw, 104px)">
+<header class="v-wrap" style="position: relative; z-index: 5; padding-top: 20px">
+<nav class="v-nav" aria-label="Website navigation">
+<a class="v-logo" href="index.html" aria-label="Sliced Bread ETL, home"><img src="assets/img/logo.svg" alt="" width="230" height="30" style="height: 30px; width: auto"></a>
+<div class="v-links">
+<a class="v-navitem" href="how-it-works.html">How it works</a>
+<div style="position: relative">
+<button class="v-navitem" type="button" aria-expanded="false" aria-controls="role-menu" data-menu-toggle>For who<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+<div hidden class="v-menu" id="role-menu">
+<a href="consultants.html">Consultants</a>
+<a href="admins.html">Admins</a>
+</div>
+</div>
+<a class="v-navitem" href="pricing.html">Pricing</a>
+</div>
+<a class="v-btn v-btn-dark v-btn-sm" href="demo.html">Book a demo<i><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></i></a>
+</nav>
+</header>
+
+<div class="v-wrap" style="display: flex; flex-direction: column; align-items: center; gap: 26px; padding-top: clamp(64px, 8.5vw, 124px); text-align: center">
+<p class="v-tag">Sliced Bread ETL</p>
+<h1 class="v-h1">The data migration <span>tool for Salesforce</span></h1>
+<p class="v-lead" style="max-width: 48ch">Move complex data into Salesforce without writing code. See what happened to every record, from the first test to the final load.</p>
+<p class="v-chip"><i><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></i>Built natively inside Salesforce.</p>
+<div class="v-actions" style="justify-content: center; margin-top: 6px">
+<a class="v-btn v-btn-dark" href="demo.html">Book a demo<i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></i></a>
+<a class="v-btn v-btn-light" href="how-it-works.html">See how it works</a>
+</div>
+</div>
+
+<div class="v-wrap" style="position: relative; margin-top: clamp(48px, 5.5vw, 80px)">
+<div class="v-frame" style="max-width: 1160px; margin: 0 auto">
+<div class="v-shot" style="aspect-ratio: 1440 / 700"><img src="assets/img/hero-recipe.webp" alt="Sliced Bread Recipe screen: source fields mapped to Account and Contact fields, with Slices loading and one Slice ready to reprocess" style="height: auto; object-fit: cover; object-position: 38.1694% 24.0701%"></div>
+</div>
+<img class="v-hide-sm" src="assets/img/record-history.webp" alt="Record history for a Contact: the source email, the correction step and the value loaded into Salesforce" style="position: absolute; right: clamp(0px, 1.5vw, 24px); bottom: clamp(-56px, -3.2vw, -24px); width: clamp(260px, 25vw, 380px); height: auto">
+</div>
+</section>
+
+<main>
+
+<section class="v-sec" style="padding-top: clamp(48px, 5vw, 72px)">
+<div class="v-wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr)); gap: clamp(40px, 6vw, 96px); align-items: center">
+<div class="v-stack" style="gap: 24px">
+<h2 class="v-h2">Used for real <span>Salesforce migrations</span></h2>
+<p class="v-body" style="max-width: 46ch">Cobra CRM reported around 50% less time building migration logic than with custom Apex on an 8.6 million record migration.</p>
+<ul class="v-logos" aria-label="Customer logo placeholders" style="width: 100%; margin-top: 8px; grid-template-columns: repeat(4, minmax(0, 1fr))">
+<li>Logo</li>
+<li>Logo</li>
+<li>Logo</li>
+<li>Logo</li>
+</ul>
+<div class="v-actions" style="margin-top: 8px">
+<a class="v-btn v-btn-dark" href="consultants.html">See how consultants use it<i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></i></a>
+<a class="v-btn v-btn-light" href="https://appexchange.salesforce.com/appxListingDetail?listingId=a0N4V00000DZClKUAX&amp;tab=r" target="_blank" rel="noopener noreferrer" style="gap: 10px">Read AppExchange reviews<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F65E2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></a>
+</div>
+</div>
+<div class="v-stackwrap">
+<span class="v-ghost v-ghost-2" aria-hidden="true"></span>
+<span class="v-ghost v-ghost-1" aria-hidden="true"></span>
+<figure class="v-card v-qcard">
+<svg width="34" height="26" viewBox="0 0 34 26" fill="#F65E2E" aria-hidden="true"><path d="M0 26V15.6C0 6.8 4.6 1.6 13 0l1.4 3.6C9.6 5 7.4 7.8 7.2 12H14v14H0zm19.6 0V15.6C19.6 6.8 24.2 1.6 32.6 0L34 3.6c-4.8 1.4-7 4.2-7.2 8.4h6.8v14h-14z"></path></svg>
+<blockquote>Customer review placeholder</blockquote>
+<figcaption><span aria-hidden="true" style="width: 48px; height: 48px; border-radius: 50%; background: #E8EEF7; flex: none"></span>Customer name and role</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<section class="v-sec" style="padding-top: 0">
+<div class="v-wrap">
+<div class="v-head">
+<div class="v-head-main">
+<h2 class="v-h2">Move your data. <span>Keep the process clear.</span></h2>
+</div>
+</div>
+<div class="v-cap">
+<div class="v-tabs" role="tablist" aria-label="Capabilities">
+<button class="v-tab" type="button" role="tab" id="cap-tab-0" aria-controls="cap-panel-0" aria-selected="true" tabindex="0"><span class="v-tab-t">Migrate data into Salesforce</span><i aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></i></button>
+<button class="v-tab" type="button" role="tab" id="cap-tab-1" aria-controls="cap-panel-1" aria-selected="false" tabindex="-1"><span class="v-tab-t">Load related records together</span><i aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></i></button>
+<button class="v-tab" type="button" role="tab" id="cap-tab-2" aria-controls="cap-panel-2" aria-selected="false" tabindex="-1"><span class="v-tab-t">Reuse your migration setup</span><i aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></i></button>
+<button class="v-tab" type="button" role="tab" id="cap-tab-3" aria-controls="cap-panel-3" aria-selected="false" tabindex="-1"><span class="v-tab-t">Know what happened to every record</span><i aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></i></button>
+</div>
+<div class="v-card v-cap-panel">
+<div id="cap-panel-0" role="tabpanel" aria-labelledby="cap-tab-0" class="v-cap-body">
+<div class="v-shot" style="aspect-ratio: 16 / 9"><img src="assets/img/sources-to-target.webp" alt="A CSV file, a source Salesforce org and an SFTP source flowing into one target org"></div>
+<div class="v-cap-txt">
+<h3 class="v-h3-lg">Migrate data into Salesforce</h3>
+<p class="v-body">Import files or move data from another Salesforce org. Clean and map the data before loading it.</p>
+<a class="v-link" href="how-it-works.html" style="margin-top: 6px">See the process<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a>
+</div>
+</div>
+<div id="cap-panel-1" role="tabpanel" aria-labelledby="cap-tab-1" hidden class="v-cap-body">
+<div class="v-shot" style="aspect-ratio: 16 / 9"><img src="assets/img/related-records.webp" alt="An Account linked to two Contacts as the data loads"></div>
+<div class="v-cap-txt">
+<h3 class="v-h3-lg">Load related records together</h3>
+<p class="v-body">Create Accounts, Contacts and other related records in the same job. Sliced Bread resolves the links as you load.</p>
+<a class="v-link" href="how-it-works.html" style="margin-top: 6px">See how related records load<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a>
+</div>
+</div>
+<div id="cap-panel-2" role="tabpanel" aria-labelledby="cap-tab-2" hidden class="v-cap-body">
+<div class="v-shot" style="aspect-ratio: 16 / 9"><img src="assets/img/reuse-recipe.webp" alt="Two test runs and a final load, all using the same Recipe version"></div>
+<div class="v-cap-txt">
+<h3 class="v-h3-lg">Reuse your migration setup</h3>
+<p class="v-body">Adjust a mapping and run it again. Keep the same logic from your first test to the final load.</p>
+<a class="v-link" href="how-it-works.html" style="margin-top: 6px">See how setup and testing work<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a>
+</div>
+</div>
+<div id="cap-panel-3" role="tabpanel" aria-labelledby="cap-tab-3" hidden class="v-cap-body">
+<div class="v-shot" style="aspect-ratio: 16 / 9"><img src="assets/img/load-results.webp" alt="A load result list with one failed Contact and its error details, ready to fix and reprocess"></div>
+<div class="v-cap-txt">
+<h3 class="v-h3-lg">Know what happened to every record</h3>
+<p class="v-body">See the original data, the values you changed and the load result. When something fails, inspect the error and fix the cause.</p>
+<a class="v-link" href="audit-trail.html" style="margin-top: 6px">Explore the audit trail<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="v-sec" style="padding-top: 0">
+<div class="v-wrap">
+<div class="v-head">
+<div class="v-head-main">
+<h2 class="v-h2">Built for Salesforce <span>consultants and admins</span></h2>
+</div>
+</div>
+<div class="v-grid2">
+<a class="v-card v-role" href="consultants.html">
+<div class="v-shot" style="aspect-ratio: 560 / 300"><img src="assets/img/consultant-handover.webp" alt="A completed Recipe handed over to the client org"></div>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding: clamp(24px, 2.6vw, 36px) clamp(18px, 2.2vw, 30px) 0">
+<h3 class="v-h3-lg">For Salesforce consultants</h3>
+<p class="v-body" style="max-width: 46ch">Run your client’s migration with logic your team can read, test and reuse. Hand over a working setup when the project is done.</p>
+<span class="v-role-go" style="margin-top: 10px"><i aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></i>Explore Sliced Bread for consultants</span>
+</div>
+</a>
+<a class="v-card v-role" href="admins.html">
+<div class="v-shot" style="aspect-ratio: 560 / 300"><img src="assets/img/admin-schedule.webp" alt="A weekly scheduled import from SFTP with its recent runs"></div>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding: clamp(24px, 2.6vw, 36px) clamp(18px, 2.2vw, 30px) 0">
+<h3 class="v-h3-lg">For Salesforce admins</h3>
+<p class="v-body" style="max-width: 46ch">Run imports and updates inside your org. Check what changed, fix errors and reuse the setup for the next job.</p>
+<span class="v-role-go" style="margin-top: 10px"><i aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></i>Explore Sliced Bread for admins</span>
+</div>
+</a>
+</div>
+</div>
+</section>
+
+<section class="v-sec" style="padding-top: 0">
+<div class="v-wrap v-bento">
+<div class="v-card" style="display: flex; flex-direction: column; align-items: flex-start; gap: 20px; padding: clamp(28px, 3vw, 44px)">
+<h2 class="v-h3-lg" style="font-size: clamp(26px, 2.4vw, 34px); max-width: 18ch">Bring your source data into Salesforce</h2>
+<p class="v-body" style="max-width: 46ch">Import files, connect another Salesforce org, or pull data from FTP, SFTP and AWS S3.</p>
+<ul class="v-srcs" aria-label="Supported sources" style="margin: 4px 0 8px">
+<li class="v-src"><i aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7v18h11V7z"></path><path d="M14 3v4h4"></path><path d="M10 13h5M10 17h5"></path></svg></i>Files</li>
+<li class="v-src"><i aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.2 9.1 4.5 4.5 0 0 0 7 18z"></path></svg></i>Salesforce</li>
+<li class="v-src"><i aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="7" rx="1.5"></rect><rect x="4" y="13" width="16" height="7" rx="1.5"></rect><path d="M16 7.5h.01M16 16.5h.01"></path></svg></i>FTP / SFTP</li>
+<li class="v-src"><i aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="2.6"></ellipse><path d="M4 6l2 13.5c.2 1 2.8 1.8 6 1.8s5.8-.8 6-1.8L20 6"></path></svg></i>AWS S3</li>
+</ul>
+<a class="v-btn v-btn-light" href="how-it-works.html" style="margin-top: auto">See supported sources</a>
+</div>
+<div class="v-card v-dark" style="display: flex; flex-direction: column; align-items: flex-start; gap: 20px; padding: clamp(28px, 3vw, 44px); background: #051F4D">
+<span class="v-ring v-hide-sm" aria-hidden="true" style="right: -150px; top: -150px; width: 380px; height: 380px; border-width: 48px"></span>
+<h2 class="v-h3-lg" style="position: relative; font-size: clamp(26px, 2.4vw, 34px); max-width: 16ch">A fixed fee, however much data you move</h2>
+<p style="position: relative; display: flex; align-items: flex-end; flex-wrap: wrap; gap: 8px 16px; margin: 4px 0 0"><span class="v-price">€150</span><span style="max-width: 15ch; padding-bottom: 8px; font-size: 14px; line-height: 1.45; color: #C9D3E6">per user, per production org, per month.</span></p>
+<p class="v-body" style="position: relative">Free sandbox use. No charges per record, per run or per credit.</p>
+<p class="v-small" style="position: relative">Billed annually, excluding VAT.</p>
+<a class="v-btn v-btn-white" href="pricing.html" style="position: relative; margin-top: auto">See pricing and licence details<i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></i></a>
+</div>
+</div>
+</section>
+
+<section class="v-sec" style="padding-top: 0">
+<div class="v-wrap">
+<div class="v-dark" style="position: relative; overflow: hidden; display: flex; align-items: center; min-height: 460px; padding: clamp(40px, 6vw, 88px); border-radius: 20px">
+<span class="v-ring v-hide-sm" aria-hidden="true" style="right: -240px; top: -220px; width: 700px; height: 700px; border-width: 64px"></span>
+<span class="v-ring v-hide-sm" aria-hidden="true" style="right: 120px; bottom: -120px; width: 260px; height: 260px; border-width: 36px; border-color: rgba(246, 94, 46, 0.55)"></span>
+<div style="position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 24px; max-width: 640px">
+<h2 class="v-h2" style="font-size: clamp(34px, 4.2vw, 60px)">Try it for your next <span>Salesforce migration</span></h2>
+<p class="v-lead" style="max-width: 46ch">Explore Sliced Bread in a ready-to-use 30-day trial org, or book a demo to discuss your migration.</p>
+<div class="v-actions" style="margin-top: 6px">
+<a class="v-btn v-btn-white" href="demo.html">Book a demo<i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></i></a>
+<a class="v-btn v-btn-ghost" href="trial.html">Request a trial org</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer class="v-foot">
+<div class="v-wrap" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px 64px">
+<div class="v-stack" style="flex: 1 1 260px; gap: 16px">
+<a class="v-logo" href="index.html" aria-label="Sliced Bread ETL, home"><img src="assets/img/logo.svg" alt="" width="230" height="30" style="height: 30px; width: auto"></a>
+</div>
+<nav class="v-foot-cols" aria-label="Footer navigation" style="flex: 2 1 520px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; font-size: 15px"><a href="index.html">Home</a><a href="how-it-works.html">How it works</a><a href="audit-trail.html">Audit trail</a><a href="pricing.html">Pricing</a><a href="trial.html">Request a trial org</a><a href="https://www.youtube.com/@SlicedBreadETL" target="_blank" rel="noopener noreferrer">Video tutorials</a><a href="https://appexchange.salesforce.com/appxListingDetail?listingId=a0N4V00000DZClKUAX" target="_blank" rel="noopener noreferrer">AppExchange</a></nav>
+</div>
+</footer>
+
+</div>
+</body>
+</html>

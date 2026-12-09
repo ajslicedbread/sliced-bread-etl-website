@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Salesforce admins · Sliced Bread ETL</title>
+<meta name="description" content="Import and update data inside your org. Build the rules without code, review the result and reuse the setup for your next job.">
+<link rel="icon" href="assets/img/logo-icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body>
+<div class="v-page">
+
+<section style="position: relative; padding-bottom: clamp(64px, 7vw, 104px)">
+<header class="v-wrap" style="position: relative; z-index: 5; padding-top: 20px">
+<nav class="v-nav" aria-label="Website navigation">
+<a class="v-logo" href="index.html" aria-label="Sliced Bread ETL, home"><img src="assets/img/logo.svg" alt="" width="230" height="30" style="height: 30px; width: auto"></a>
+<div class="v-links">
+<a class="v-navitem" href="how-it-works.html">How it works</a>
+<div style="position: relative">
+<button class="v-navitem" type="button" data-current="true" aria-expanded="false" aria-controls="role-menu" data-menu-toggle>For who<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+<div hidden class="v-menu" id="role-menu">
+<a href="consultants.html">Consultants</a>
+<a href="admins.html" aria-current="page">Admins</a>
+</div>
+</div>
+<a class="v-navitem" href="pricing.html">Pricing</a>
+</div>
+<a class="v-btn v-btn-dark v-btn-sm" href="demo.html">Book a demo<i><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></i></a>
+</nav>
+</header>
+
+<div class="v-wrap v-split" style="align-items: center; padding-top: clamp(56px, 7vw, 104px)">
+<div class="v-stack" style="gap: 24px">
+<p class="v-tag">For Salesforce admins</p>
+<h1 class="v-h1 v-h1-sm">Take control of <span>your Salesforce imports</span></h1>
+<p class="v-lead">Import and update data inside your org. Build the rules without code, review the result and reuse the setup for your next job.</p>
+<div class="v-actions" style="margin-top: 6px">
+<a class="v-btn v-btn-dark" href="trial.html">Request a trial org<i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></i></a>
+<a class="v-btn v-btn-light" href="demo.html">Book a demo</a>
+</div>
+</div>
+<div class="v-frame">
+<div class="v-shot" style="aspect-ratio: 560 / 340"><img src="assets/img/admin-schedule.webp" alt="A weekly scheduled import from SFTP with its recent runs"></div>
+</div>
+</div>
+</section>
+
+<main>
+
+<section class="v-sec" style="padding-top: 0">
+<div class="v-wrap">
+<div class="v-head">
+<div class="v-head-main">
+<h2 class="v-h2">Handle the data work that keeps coming back</h2>
+</div>
+</div>
+<div class="v-grid4">
+<article class="v-card" style="display: flex; flex-direction: column; gap: 16px; min-height: 290px; padding: 28px">
+<div style="display: flex; align-items: center; justify-content: space-between"><span class="v-ico v-ico-navy"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"></path></svg></span></div>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px"><h3 class="v-h3">Import new data</h3><p class="v-small">Bring source files into Salesforce and load related records together.</p></div>
+</article>
+<article class="v-card" style="display: flex; flex-direction: column; gap: 16px; min-height: 290px; padding: 28px">
+<div style="display: flex; align-items: center; justify-content: space-between"><span class="v-ico v-ico-navy"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"></path><path d="m13.5 6.5 4 4"></path></svg></span></div>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px"><h3 class="v-h3">Update existing records</h3><p class="v-small">Match records and apply the changes your org needs using a configured job.</p></div>
+</article>
+<article class="v-card" style="display: flex; flex-direction: column; gap: 16px; min-height: 290px; padding: 28px">
+<div style="display: flex; align-items: center; justify-content: space-between"><span class="v-ico v-ico-navy"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m8 12.5 2.8 2.8L16.5 9.5"></path></svg></span></div>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px"><h3 class="v-h3">Clean and validate values</h3><p class="v-small">Set rules to standardise source values, check required data and handle duplicates before loading.</p></div>
+</article>
+<article class="v-card" style="display: flex; flex-direction: column; gap: 16px; min-height: 290px; padding: 28px">
+<div style="display: flex; align-items: center; justify-content: space-between"><span class="v-ico v-ico-navy"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></span></div>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px"><h3 class="v-h3">Run recurring imports</h3><p class="v-small">Schedule imports from a connected source and review the results inside Salesforce.</p></div>
+</article>
+</div>
+<div class="v-actions" style="margin-top: 32px">
+<a class="v-btn v-btn-dark" href="how-it-works.html">See supported sources and scheduling<i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></i></a>
+</div>
+</div>
+</section>
+
+<section class="v-sec" style="padding-top: 0">
+<div class="v-wrap v-split v-flip" style="align-items: center">
+<div class="v-stack" style="gap: 22px">
+<h2 class="v-h2">Check the changes before they reach your records</h2>
+<p class="v-body">Test the job and review planned changes in the Load Plan. Adjust the mappings or rules, then run it again when you are ready.</p>
+<div class="v-actions" style="margin-top: 6px">
+<a class="v-btn v-btn-dark" href="how-it-works.html">See testing and the Load Plan<i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></i></a>
+</div>
+</div>
+<div class="v-frame">
+<div class="v-shot" style="aspect-ratio: 560 / 340"><img src="assets/img/load-plan.webp" alt="A Load Plan listing planned creates and updates before the load is committed"></div>
+</div>
+</div>
+</section>
+
+<section class="v-sec" style="padding-top: 0">
+<div class="v-wrap v-split" style="align-items: center">
+<div class="v-stack" style="gap: 22px">
+<h2 class="v-h2">Know what happened <span>to every record</span></h2>
+<p class="v-body">See the original data, the values you changed and the load result. When something fails, inspect the error and fix the cause.</p>
+<p class="v-small">Reprocess failed Slices after correcting the issue. Add the Sliced Bread Record History component to Salesforce record pages to make the processing history available there.</p>
+<div class="v-actions" style="margin-top: 6px">
+<a class="v-btn v-btn-dark" href="audit-trail.html">Explore the audit trail<i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></i></a>
+</div>
+</div>
+<div class="v-dark" style="position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; min-height: 420px; padding: 32px 16px; border-radius: 18px">
+<span class="v-ring" aria-hidden="true" style="left: -120px; top: -140px; width: 380px; height: 380px; border-width: 48px"></span>
+<img src="assets/img/record-history.webp" alt="Record history for a Contact: the source email, the correction step and the value loaded into Salesforce" style="position: relative; width: min(100%, 440px); height: auto">
+</div>
+</div>
+</section>
+
+<section class="v-sec" style="padding-top: 0">
+<div class="v-wrap">
+<div class="v-head">
+<div class="v-head-main">
+<h2 class="v-h2">Keep the next import ready to run</h2>
+</div>
+</div>
+<div class="v-grid2">
+<article class="v-card" style="display: flex; flex-direction: column; gap: 16px; min-height: 250px; padding: clamp(28px, 3vw, 40px)">
+<span class="v-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"></path><circle cx="15" cy="6" r="2"></circle><circle cx="9" cy="12" r="2"></circle><circle cx="17" cy="18" r="2"></circle></svg></span>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px"><h3 class="v-h3-lg">Maintain the rules in Salesforce</h3><p class="v-body">Update mappings and processing steps when the source data or your org changes.</p></div>
+</article>
+<article class="v-card" style="display: flex; flex-direction: column; gap: 16px; min-height: 250px; padding: clamp(28px, 3vw, 40px)">
+<span class="v-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 2 4 4-4 4M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4M21 13v2a3 3 0 0 1-3 3H3"></path></svg></span>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px"><h3 class="v-h3-lg">Reuse the work already done</h3><p class="v-body">Use the existing Recipe for the next file or scheduled job. Check the results each time it runs.</p></div>
+</article>
+</div>
+<div class="v-actions" style="margin-top: 32px">
+<a class="v-btn v-btn-dark" href="how-it-works.html">See how Recipes work<i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></i></a>
+</div>
+</div>
+</section>
+
+<section class="v-sec" style="padding-top: 0">
+<div class="v-wrap">
+<div class="v-dark" style="position: relative; overflow: hidden; display: flex; align-items: center; min-height: 440px; padding: clamp(40px, 6vw, 88px); border-radius: 20px">
+<span class="v-ring v-hide-sm" aria-hidden="true" style="right: -240px; top: -220px; width: 700px; height: 700px; border-width: 64px"></span>
+<span class="v-ring v-hide-sm" aria-hidden="true" style="right: 120px; bottom: -120px; width: 260px; height: 260px; border-width: 36px; border-color: rgba(246, 94, 46, 0.55)"></span>
+<div style="position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 22px; max-width: 680px">
+<h2 class="v-h2" style="font-size: clamp(34px, 4.2vw, 60px)">Try it in a sandbox first</h2>
+<p class="v-lead" style="max-width: 50ch">Install Sliced Bread in your sandbox for free, or request a ready-to-use 30-day trial org. Test a job before using it in production.</p>
+<p class="v-small" style="max-width: 50ch">Production licences cost €150 per user, per production org, per month, billed annually and excluding VAT.</p>
+<div class="v-actions" style="margin-top: 6px">
+<a class="v-btn v-btn-white" href="https://appexchange.salesforce.com/appxListingDetail?listingId=a0N4V00000DZClKUAX" target="_blank" rel="noopener noreferrer">Install free in your sandbox<i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></i></a>
+<a class="v-btn v-btn-ghost" href="trial.html">Request a trial org</a>
+<a class="v-btn v-btn-ghost" href="pricing.html">See pricing</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer class="v-foot">
+<div class="v-wrap" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px 64px">
+<div class="v-stack" style="flex: 1 1 260px; gap: 16px">
+<a class="v-logo" href="index.html" aria-label="Sliced Bread ETL, home"><img src="assets/img/logo.svg" alt="" width="230" height="30" style="height: 30px; width: auto"></a>
+</div>
+<nav class="v-foot-cols" aria-label="Footer navigation" style="flex: 2 1 520px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; font-size: 15px"><a href="index.html">Home</a><a href="how-it-works.html">How it works</a><a href="audit-trail.html">Audit trail</a><a href="pricing.html">Pricing</a><a href="trial.html">Request a trial org</a><a href="https://www.youtube.com/@SlicedBreadETL" target="_blank" rel="noopener noreferrer">Video tutorials</a><a href="https://appexchange.salesforce.com/appxListingDetail?listingId=a0N4V00000DZClKUAX" target="_blank" rel="noopener noreferrer">AppExchange</a></nav>
+</div>
+</footer>
+
+</div>
+</body>
+</html>

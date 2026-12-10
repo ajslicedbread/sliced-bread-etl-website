@@ -1,4 +1,4 @@
-// Sliced Bread ETL website: "For who" menu and the capability tabs on the home page.
+// Sliced Bread ETL website: "For who" menu, the capability tabs and the review carousel on the home page.
 (function () {
   // "For who" dropdown in the navigation
   document.querySelectorAll('[data-menu-toggle]').forEach(function (button) {
@@ -57,6 +57,31 @@
           select(next, true);
         }
       });
+    });
+  });
+
+  // Customer review carousel
+  document.querySelectorAll('[data-reviews]').forEach(function (root) {
+    var items = Array.prototype.slice.call(root.querySelectorAll('.v-qitem'));
+    var dots = Array.prototype.slice.call(root.querySelectorAll('.v-qdots i'));
+    var current = 0;
+
+    function show(index) {
+      current = (index + items.length) % items.length;
+      items.forEach(function (item, i) {
+        item.setAttribute('data-on', i === current ? 'true' : 'false');
+        item.setAttribute('aria-hidden', i === current ? 'false' : 'true');
+      });
+      dots.forEach(function (dot, i) {
+        dot.setAttribute('data-on', i === current ? 'true' : 'false');
+      });
+    }
+
+    root.querySelector('[data-review-prev]').addEventListener('click', function () {
+      show(current - 1);
+    });
+    root.querySelector('[data-review-next]').addEventListener('click', function () {
+      show(current + 1);
     });
   });
 })();

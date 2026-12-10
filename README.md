@@ -21,7 +21,7 @@ Plain HTML, CSS and a small script. No build step and no dependencies.
 
 ```
 assets/css/site.css   shared styles for every page
-assets/js/site.js     "For who" menu and the capability tabs on the home page
+assets/js/site.js     "For who" menu, capability tabs and review carousel on the home page
 assets/img/           logo, product screenshots and illustrations
 ```
 
@@ -43,7 +43,6 @@ Upload the repository root to any static host, such as GitHub Pages, Netlify, Ve
 
 These parts came over from the design as placeholders and need real content before launch:
 
-- Home: four customer logo slots and the customer review card.
 - Request a trial org: the form has fields but no submit button and does not send anywhere yet. Connect it to your form or CRM tool.
 - Book a demo: a booking calendar slot and a product walkthrough screenshot slot. Embed your scheduling tool.
 - Audit trail: one image placeholder.

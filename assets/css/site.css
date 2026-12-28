@@ -176,5 +176,4 @@ a:hover{color:#173B7E}
 .v-consent p{flex:1 1 360px;margin:0}
 .v-consent a{color:#C2410C;text-decoration:underline}
 .v-consent-actions{display:flex;gap:10px}
-.v-consent-deny{background:#fff;color:#051F4D;box-shadow:inset 0 0 0 1px rgba(5,31,77,.25);border:0;cursor:pointer;font-family:inherit}
 .v-consent .v-btn{padding:6px 22px;min-height:44px}

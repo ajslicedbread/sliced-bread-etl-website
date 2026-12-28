@@ -141,17 +141,15 @@
     banner.setAttribute('role', 'dialog');
     banner.setAttribute('aria-label', 'Cookie settings');
     banner.innerHTML =
-      '<p>We only use optional cookies, such as analytics, if you allow them. Deny keeps them off and the site works the same. ' +
-      'Read our <a href="' + PRIVACY_URL + '">privacy policy</a>. ' +
-      'You can change your choice at any time with Cookie settings in the footer.</p>' +
+      '<p>We\u2019d like to use analytics cookies to improve the site. Optional, off unless you accept. ' +
+      '<a href="' + PRIVACY_URL + '">Privacy policy</a></p>' +
       '<div class="v-consent-actions">' +
-      '<button type="button" class="v-btn v-btn-sm v-consent-deny">Deny</button>' +
+      '<button type="button" class="v-btn v-btn-dark v-btn-sm v-consent-deny">Deny</button>' +
       '<button type="button" class="v-btn v-btn-dark v-btn-sm v-consent-accept">Accept</button>' +
       '</div>';
     banner.querySelector('.v-consent-deny').addEventListener('click', function () { choose('denied'); });
     banner.querySelector('.v-consent-accept').addEventListener('click', function () { choose('accepted'); });
     document.body.appendChild(banner);
-    banner.querySelector('.v-consent-accept').focus({ preventScroll: true });
   }
 
   var footerNav = document.querySelector('.v-foot-cols');

@@ -91,7 +91,7 @@
   // It is switched on after Accept and never runs after Deny.
   var CONSENT_KEY = 'sb-consent';
   var CONSENT_DAYS = 30;
-  var PRIVACY_URL = 'https://slicedbreadetl.com/privacy-policy/';
+  var PRIVACY_URL = 'privacy-policy.html';
 
   function readConsent() {
     try {
@@ -142,7 +142,7 @@
     banner.setAttribute('aria-label', 'Cookie settings');
     banner.innerHTML =
       '<p>We only use optional cookies, such as analytics, if you allow them. Deny keeps them off and the site works the same. ' +
-      'Read our <a href="' + PRIVACY_URL + '" target="_blank" rel="noopener noreferrer">privacy policy</a>. ' +
+      'Read our <a href="' + PRIVACY_URL + '">privacy policy</a>. ' +
       'You can change your choice at any time with Cookie settings in the footer.</p>' +
       '<div class="v-consent-actions">' +
       '<button type="button" class="v-btn v-btn-sm v-consent-deny">Deny</button>' +

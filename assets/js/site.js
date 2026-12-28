@@ -1,4 +1,4 @@
-// Sliced Bread ETL website: "For who" menu, the capability tabs and the review carousel on the home page.
+// Sliced Bread ETL website: "For who" menu, capability tabs, review carousel and cookie consent.
 (function () {
   // "For who" dropdown in the navigation
   document.querySelectorAll('[data-menu-toggle]').forEach(function (button) {
@@ -84,4 +84,88 @@
       show(current + 1);
     });
   });
+
+  // Cookie consent. Optional scripts stay off until the visitor accepts.
+  // To add an optional tracker, mark it up as:
+  //   <script type="text/plain" data-consent="analytics" src="..."></script>
+  // It is switched on after Accept and never runs after Deny.
+  var CONSENT_KEY = 'sb-consent';
+  var CONSENT_DAYS = 30;
+  var PRIVACY_URL = 'https://slicedbreadetl.com/privacy-policy/';
+
+  function readConsent() {
+    try {
+      var saved = JSON.parse(localStorage.getItem(CONSENT_KEY));
+      if (saved && (saved.choice === 'accepted' || saved.choice === 'denied') && saved.expires > Date.now()) return saved.choice;
+    } catch (e) {}
+    return null;
+  }
+
+  function saveConsent(choice) {
+    try {
+      localStorage.setItem(CONSENT_KEY, JSON.stringify({ choice: choice, expires: Date.now() + CONSENT_DAYS * 86400000 }));
+    } catch (e) {}
+  }
+
+  function enableOptionalScripts() {
+    document.querySelectorAll('script[type="text/plain"][data-consent]').forEach(function (old) {
+      var s = document.createElement('script');
+      Array.prototype.forEach.call(old.attributes, function (a) {
+        if (a.name !== 'type') s.setAttribute(a.name, a.value);
+      });
+      s.text = old.text;
+      old.parentNode.replaceChild(s, old);
+    });
+  }
+
+  var banner = null;
+  var previous = readConsent();
+
+  function closeBanner() {
+    if (banner) { banner.remove(); banner = null; }
+  }
+
+  function choose(choice) {
+    var wasAccepted = previous === 'accepted';
+    saveConsent(choice);
+    previous = choice;
+    closeBanner();
+    if (choice === 'accepted') enableOptionalScripts();
+    else if (wasAccepted) window.location.reload(); // stop anything already running
+  }
+
+  function openBanner() {
+    if (banner) return;
+    banner = document.createElement('div');
+    banner.className = 'v-consent';
+    banner.setAttribute('role', 'dialog');
+    banner.setAttribute('aria-label', 'Cookie settings');
+    banner.innerHTML =
+      '<p>We only use optional cookies, such as analytics, if you allow them. Deny keeps them off and the site works the same. ' +
+      'Read our <a href="' + PRIVACY_URL + '" target="_blank" rel="noopener noreferrer">privacy policy</a>. ' +
+      'You can change your choice at any time with Cookie settings in the footer.</p>' +
+      '<div class="v-consent-actions">' +
+      '<button type="button" class="v-btn v-btn-sm v-consent-deny">Deny</button>' +
+      '<button type="button" class="v-btn v-btn-dark v-btn-sm v-consent-accept">Accept</button>' +
+      '</div>';
+    banner.querySelector('.v-consent-deny').addEventListener('click', function () { choose('denied'); });
+    banner.querySelector('.v-consent-accept').addEventListener('click', function () { choose('accepted'); });
+    document.body.appendChild(banner);
+    banner.querySelector('.v-consent-accept').focus({ preventScroll: true });
+  }
+
+  var footerNav = document.querySelector('.v-foot-cols');
+  if (footerNav) {
+    var settings = document.createElement('a');
+    settings.href = '#cookie-settings';
+    settings.textContent = 'Cookie settings';
+    settings.addEventListener('click', function (event) {
+      event.preventDefault();
+      openBanner();
+    });
+    footerNav.appendChild(settings);
+  }
+
+  if (previous === 'accepted') enableOptionalScripts();
+  if (previous === null) openBanner();
 })();

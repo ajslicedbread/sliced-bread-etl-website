@@ -53,6 +53,8 @@ The site shows a consent banner (Accept, Deny) on a visitor's first visit. The c
 
 Optional trackers must be added as `<script type="text/plain" data-consent="analytics" src="..."></script>`. They stay off until the visitor accepts and never run after Deny.
 
-Checked 28 December 2026: the site currently sets no cookies and runs no analytics, tag manager, visitor tracking or embeds. The only third-party request is Google Fonts (Poppins). The demo (Calendly) and trial (HubSpot) embeds are not live yet; add them behind consent.
+Google Tag Manager (`GTM-PS48VJW7`, copied from the old site) loads from `site.js` only after Accept. Analytics storage is granted on Accept and stays denied otherwise.
+
+Checked 28 December 2026: before consent the site sets no cookies and runs no analytics, tag manager, visitor tracking or embeds. The only third-party request is Google Fonts (Poppins). The demo (Calendly) and trial (HubSpot) embeds are not live yet; add them behind consent.
 
 `privacy-policy.html` is a copy of the policy from slicedbreadetl.com. Its Google Analytics section (11) describes the old site: update it once the new site's trackers are confirmed.

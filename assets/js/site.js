@@ -107,7 +107,24 @@
     } catch (e) {}
   }
 
+  // Google Tag Manager loads only after the visitor accepts.
+  var GTM_ID = 'GTM-PS48VJW7';
+  function loadTagManager() {
+    if (window.__sbGtm) return;
+    window.__sbGtm = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' });
+    window.gtag('consent', 'update', { analytics_storage: 'granted' });
+    window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    var tag = document.createElement('script');
+    tag.async = true;
+    tag.src = 'https://www.googletagmanager.com/gtm.js?id=' + GTM_ID;
+    document.head.appendChild(tag);
+  }
+
   function enableOptionalScripts() {
+    loadTagManager();
     document.querySelectorAll('script[type="text/plain"][data-consent]').forEach(function (old) {
       var s = document.createElement('script');
       Array.prototype.forEach.call(old.attributes, function (a) {

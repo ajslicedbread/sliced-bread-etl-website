@@ -46,3 +46,16 @@ These parts came over from the design as placeholders and need real content befo
 - Request a trial org: the form has fields but no submit button and does not send anywhere yet. Connect it to your form or CRM tool.
 - Book a demo: a booking calendar slot and a product walkthrough screenshot slot. Embed your scheduling tool.
 - Audit trail: one image placeholder.
+
+## Cookies and consent
+
+Checked 28 December 2026. The site sets no cookies and runs no analytics, tag manager, visitor tracking or embeds, so no consent banner is in place. The only third-party request is Google Fonts (Poppins) in the `<head>` of every page.
+
+A banner (Accept, Deny, privacy link, a way to change the choice later, optional scripts blocked until opt-in) is needed as soon as any of these is added:
+
+- Google Analytics, Tag Manager or any visitor tracking
+- The Calendly embed on the demo page
+- The HubSpot form on the trial page
+- Any other embed that sets cookies
+
+Booking and trial requests must keep working after a visitor denies consent.
